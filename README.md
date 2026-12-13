@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Lisbon-555555?style=flat-square&logo=googlemaps&logoColor=white" alt="Based in Lisbon" />
 </p>
 
-Hi, I'm Nicklas. I spent about 10 years on the customer side of things: support, sales and operations, plus a few years running my own recruitment agency in Lisbon. I trained as a web developer, and since 2022 I've been building software again, now with AI doing a lot of the typing.
+Hi, I'm Nicklas. I spent about 10 years on the customer side of things: support, sales and operations, plus a few years running my own recruitment agency in Lisbon. I was educated as a web developer, and since 2022 I've been building software again, now with AI doing a lot of the typing.
 
 What I care about is shipping things people actually use, and setting up the process so the quality holds when most of the code is written by agents.
 
