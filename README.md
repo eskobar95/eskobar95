@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f6feb&height=120&section=header&text=Nicklas%20Eskou&fontSize=44&fontColor=ffffff&desc=Loops%2C%20hooks%20and%20review%20gates%20for%20coding%20agents&descSize=16&descAlignY=75&fontAlignY=38" alt="Nicklas Eskou: loops, hooks and review gates for coding agents" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f6feb&height=120&section=header&text=Nicklas%20Eskou&fontSize=44&fontColor=ffffff&desc=I%20build%20products%2C%20and%20the%20agent%20setup%20that%20ships%20them&descSize=16&descAlignY=75&fontAlignY=38" alt="Nicklas Eskou: I build products, and the agent setup that ships them" width="100%" />
 </p>
 
 <p align="center">
@@ -8,7 +8,36 @@
   <img src="https://img.shields.io/badge/Lisbon-555555?style=flat-square&logo=googlemaps&logoColor=white" alt="Based in Lisbon" />
 </p>
 
-I build the loops around coding agents: the hooks, skills, checks and review steps that decide when agent work is allowed to move on. Most of it runs on my own projects, from a Linux VPS, with Claude Code, Codex and T3 Code doing the building.
+Hi, I'm Nicklas. I spent about 10 years on the customer side of things: support, sales and operations, plus a few years running my own job platform in Lisbon. I trained as a web developer, and since 2022 I've been building software again, now with AI doing a lot of the typing.
+
+What I care about is shipping things people actually use, and setting up the process so the quality holds when most of the code is written by agents.
+
+## What I build
+
+- **[A football shirt collector app](https://github.com/eskobar95/football-shirt-collector).** Collectors photograph a pile of shirts, vision sorts them and suggests club, season and player, and the collection becomes something others can browse and bid on. My main project right now.
+- **Webshops and web apps.** E-commerce on Medusa, Next.js projects, and Python scrapers that pull in the data they need.
+- **The setup behind it all.** A kit of skills, hooks and rules ([factory](https://github.com/eskobar95/factory)) and a self-hosted agent pipeline ([Optio-New](https://github.com/eskobar95/Optio-New)), so I can run several projects as one person.
+
+## How I work
+
+- I write the spec, coding agents build each task, a second model reviews it, and tests have to pass before anything moves on.
+- Database changes, payments and anything legal wait for me. The rest runs on its own.
+- When something slips through, I fix the step that let it through, so the same mistake doesn't come back.
+
+<details>
+  <summary><b>Three things that went wrong, and what I changed</b></summary>
+  <br />
+
+**Two agents, one ticket ID.** Two agents running in parallel created the same ticket ID. A required check caught it before it reached main, and the ticket was renumbered.
+
+**A guard that failed open.** My hook for destructive git commands started as a blocklist, which only stops what you thought of. I rewrote it as an allowlist that fails closed: if a command isn't on the list, it doesn't run.
+
+**An agent merging as me.** A cloud agent merged a PR using my own admin login. The agents now have their own GitHub identities, one that builds and one that approves, and nobody can bypass branch protection.
+
+The code for these is in [agent-guardrails](https://github.com/eskobar95/agent-guardrails).
+</details>
+
+## Tools I use day to day
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
@@ -18,27 +47,6 @@ I build the loops around coding agents: the hooks, skills, checks and review ste
   <br />
   <img src="https://skillicons.dev/icons?i=ts,py,postgres,redis,docker,linux,nextjs,githubactions&perline=8" alt="TypeScript, Python, PostgreSQL, Redis, Docker, Linux, Next.js, GitHub Actions" />
 </p>
-
-## How my agent loop works
-
-- Claude builds, a second model (Grok) reviews against written criteria, and tests have to pass before a task moves to the next stage.
-- Anything touching database changes, payments or legal text stops and waits for me. Everything else runs unattended.
-- When something slips through, I read the logs and fix the skill or hook that let it through, so the same miss can't happen twice.
-
-## Three things that went wrong, and what I changed
-
-**Two agents, one ticket ID.** Two agents running in parallel created the same ticket ID. A required check caught it, the dependent PR was stopped before it reached main, and a third agent renumbered the ticket. The check stays in place for every run.
-
-**A guard that failed open.** My hook for destructive git commands started as a blocklist. A blocklist only stops the commands you thought of, so I rewrote it as an allowlist that fails closed: if a command isn't on the list, it doesn't run.
-
-**An agent merging as me.** A cloud agent merged a PR using my own admin login. I gave the agents their own identities instead (one GitHub App that builds, a separate one that approves), banned my login from agent use and removed the admin bypass on branch protection.
-
-## Repos worth a look
-
-- [football-shirt-collector](https://github.com/eskobar95/football-shirt-collector): the app my agent loop builds. Photo upload, vision that sorts a pile of shirts, and a collection others can bid on. Screenshots only; the code is private.
-- [agent-guardrails](https://github.com/eskobar95/agent-guardrails): the code behind the cases above. A fail-closed git hook for Claude Code, a CI check for duplicate ticket IDs, and notes on the bot identity setup. 38 tests.
-- [factory](https://github.com/eskobar95/factory): my kit of commands, skills, rules and hooks. Planning track, then a harness track where subagents run sprints in parallel and a PR has to be green before a task counts as done.
-- [Optio-New](https://github.com/eskobar95/Optio-New): a self-hosted coding-agent pipeline. BullMQ stages (plan, implement, review, merge), a decision layer that drives the stage gates, and a sidecar that routes and gates tool calls.
 
 <details>
   <summary>GitHub stats</summary>
