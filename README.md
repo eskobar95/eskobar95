@@ -35,6 +35,7 @@ I build the loops around coding agents: the hooks, skills, checks and review ste
 
 ## Repos worth a look
 
+- [football-shirt-collector](https://github.com/eskobar95/football-shirt-collector): the app my agent loop builds. Photo upload, vision that sorts a pile of shirts, and a collection others can bid on. Screenshots only; the code is private.
 - [agent-guardrails](https://github.com/eskobar95/agent-guardrails): the code behind the cases above. A fail-closed git hook for Claude Code, a CI check for duplicate ticket IDs, and notes on the bot identity setup. 38 tests.
 - [factory](https://github.com/eskobar95/factory): my kit of commands, skills, rules and hooks. Planning track, then a harness track where subagents run sprints in parallel and a PR has to be green before a task counts as done.
 - [Optio-New](https://github.com/eskobar95/Optio-New): a self-hosted coding-agent pipeline. BullMQ stages (plan, implement, review, merge), a decision layer that drives the stage gates, and a sidecar that routes and gates tool calls.
