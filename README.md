@@ -22,20 +22,8 @@ What I care about is shipping things people actually use, and setting up the pro
 
 - I write the spec, coding agents build each task, a second model reviews it, and tests have to pass before anything moves on.
 - Database changes, payments and anything legal wait for me. The rest runs on its own.
-- When something slips through, I fix the step that let it through, so the same mistake doesn't come back.
+- When something slips through, I fix the step that let it through, so the same mistake doesn't come back. Some of those fixes are public in [agent-guardrails](https://github.com/eskobar95/agent-guardrails).
 
-<details>
-  <summary><b>Three things that went wrong, and what I changed</b></summary>
-  <br />
-
-**Two agents, one ticket ID.** Two agents running in parallel created the same ticket ID. A required check caught it before it reached main, and the ticket was renumbered.
-
-**A guard that failed open.** My hook for destructive git commands started as a blocklist, which only stops what you thought of. I rewrote it as an allowlist that fails closed: if a command isn't on the list, it doesn't run.
-
-**An agent merging as me.** A cloud agent merged a PR using my own admin login. The agents now have their own GitHub identities, one that builds and one that approves, and nobody can bypass branch protection.
-
-The code for these is in [agent-guardrails](https://github.com/eskobar95/agent-guardrails).
-</details>
 
 ## Tools I use day to day
 
