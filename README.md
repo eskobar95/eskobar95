@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/REPLACE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/nicklaseskou/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://eskobar.dev"><img src="https://img.shields.io/badge/eskobar.dev-222222?style=flat-square&logo=googlechrome&logoColor=white" alt="Website: eskobar.dev" /></a>
   <img src="https://img.shields.io/badge/Lisbon-555555?style=flat-square&logo=googlemaps&logoColor=white" alt="Based in Lisbon" />
 </p>
