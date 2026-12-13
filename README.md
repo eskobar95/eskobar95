@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f6feb&height=120&section=header&text=Nicklas%20Eskou&fontSize=44&fontColor=ffffff&desc=I%20build%20products%2C%20and%20the%20agent%20setup%20that%20ships%20them&descSize=16&descAlignY=75&fontAlignY=38" alt="Nicklas Eskou: I build products, and the agent setup that ships them" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f6feb&height=120&section=header&text=eskobar95&fontSize=44&fontColor=ffffff&desc=I%20build%20products%2C%20and%20the%20agent%20setup%20that%20ships%20them&descSize=16&descAlignY=75&fontAlignY=38" alt="eskobar95: I build products, and the agent setup that ships them" width="100%" />
 </p>
 
 <p align="center">
